@@ -1,0 +1,495 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>OptimaNova AI • Executive AI Masterclass • Week 1 Toolkit</title>
+<style>
+:root{
+  --brand:#0C2340;      /* navy */
+  --accent:#00B3A4;     /* teal */
+  --accent-2:#2563EB;   /* blue link */
+  --ink:#0F172A;        /* almost black */
+  --muted:#F5F7FB;      /* light background */
+  --card:#FFFFFF;
+  --ok:#15803D;
+  --warn:#92400E;
+  --shadow:0 6px 24px rgba(0,0,0,0.08), 0 2px 8px rgba(0,0,0,0.06);
+}
+*{box-sizing:border-box}
+html,body{margin:0;padding:0;background:var(--muted);color:var(--ink);font:16px/1.5 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, "Apple Color Emoji","Segoe UI Emoji"}
+a{color:var(--accent-2);text-decoration:none}
+a:hover{text-decoration:underline}
+.container{max-width:1100px;margin:0 auto;padding:24px}
+.header{background:linear-gradient(120deg,var(--brand),#142F57);color:#fff;padding:28px 24px;border-bottom:6px solid var(--accent)}
+.brand{display:flex;align-items:center;gap:16px}
+.logo{
+  width:42px;height:42px;border-radius:8px;
+  background:conic-gradient(from 200deg,var(--accent),#19C7B8,var(--accent) 60%,rgba(255,255,255,0.95) 61%,var(--accent));
+  box-shadow:0 4px 18px rgba(0,0,0,0.25), inset 0 0 12px rgba(255,255,255,0.2);
+}
+.brand h1{margin:0;font-size:20px;letter-spacing:0.3px;font-weight:700}
+.tagline{margin-top:6px;font-size:14px;opacity:0.9}
+.nav{display:flex;flex-wrap:wrap;gap:12px;margin-top:12px}
+.nav a{background:rgba(255,255,255,0.12);border:1px solid rgba(255,255,255,0.25);padding:8px 12px;border-radius:10px;color:#fff}
+.nav a:hover{background:rgba(255,255,255,0.18)}
+.grid{display:grid;grid-template-columns:repeat(12,1fr);gap:18px;margin-top:24px}
+.card{grid-column:span 12;background:var(--card);border-radius:14px;box-shadow:var(--shadow);padding:18px 20px}
+.card h2{margin:0 0 10px 0;font-size:20px}
+.card h3{margin:16px 0 10px 0;font-size:16px}
+.card .muted{color:#475569}
+.small{font-size:13px;color:#475569}
+.kpis{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+.kpi{background:var(--muted);border:1px solid #E5E7EB;border-radius:12px;padding:14px}
+.kpi b{display:block;font-size:22px}
+.btn{display:inline-block;border:1px solid #D1D5DB;background:#fff;color:#111827;border-radius:10px;padding:8px 12px;cursor:pointer}
+.btn.primary{background:var(--accent);border-color:var(--accent);color:#fff}
+.btn.ghost{background:transparent;border-color:#CBD5E1}
+.btn:disabled{opacity:0.6;cursor:not-allowed}
+input[type="number"],input[type="text"],textarea,select{
+  width:100%;padding:10px 12px;border:1px solid #CBD5E1;border-radius:10px;background:#fff
+}
+textarea{min-height:120px;resize:vertical}
+hr{border:0;border-top:1px solid #E5E7EB;margin:16px 0}
+table{width:100%;border-collapse:collapse}
+th,td{padding:10px;border-bottom:1px solid #E5E7EB;text-align:left;font-size:14px}
+th{background:#F8FAFC}
+.badge{display:inline-block;padding:2px 8px;border-radius:999px;background:#E7F7F5;color:#065F5B;font-size:12px;border:1px solid #B6F1EA}
+.flex{display:flex;gap:10px;align-items:center;flex-wrap:wrap}
+.right{float:right}
+footer{margin:40px 0 20px 0;text-align:center;color:#64748B}
+.copy-wrap{position:relative}
+.copy-msg{position:absolute;right:10px;top:-8px;background:#111827;color:#fff;font-size:12px;padding:3px 7px;border-radius:8px;opacity:0;transition:opacity .25s}
+.copy-msg.show{opacity:1}
+/* Print friendly */
+@media print{
+  .header,.nav,.btn,.right{display:none !important}
+  .card{box-shadow:none;border:1px solid #E5E7EB}
+  body{background:#fff}
+}
+</style>
+</head>
+<body>
+<header class="header">
+  <div class="container">
+    <div class="brand">
+      <div class="logo" aria-hidden="true"></div>
+      <div>
+        <h1>OptimaNova AI • Executive AI Masterclass • Week 1 Toolkit</h1>
+        <div class="tagline">Summary, prompts, ROI calculator, and one week pilot planner. Built for recurring cohorts.</div>
+      </div>
+    </div>
+    <nav class="nav">
+      <a href="#summary">Summary</a>
+      <a href="#prompts">Prompt kit</a>
+      <a href="#roi">ROI calculator</a>
+      <a href="#pilot">One week pilot</a>
+      <a href="#resources">Resources</a>
+    </nav>
+  </div>
+</header>
+
+<main class="container">
+
+  <!-- Summary -->
+  <section id="summary" class="card">
+    <h2>Week 1 summary</h2>
+    <div class="kpis">
+      <div class="kpi"><b>12.2</b><span class="small">percent more tasks completed with AI on supported tasks</span></div>
+      <div class="kpi"><b>25.1</b><span class="small">percent faster delivery on supported tasks</span></div>
+      <div class="kpi"><b>40+</b><span class="small">percent quality lift reported in a leading field study</span></div>
+    </div>
+    <h3>What you learned</h3>
+    <ul>
+      <li>Where AI reliably helps senior leaders: structured, frequent, text heavy work.</li>
+      <li>How to run a small demo safely with a risk check against the source text.</li>
+      <li>How DMV peers are using AI for constituent help, open data, and service routing.</li>
+      <li>The three levers: automate steps, augment judgment, accelerate first draft.</li>
+    </ul>
+    <div class="small muted">Notes for context. These figures summarize well known studies used in class. Keep the focus on your own baseline and improvements.</div>
+  </section>
+
+  <!-- Prompt Kit -->
+  <section id="prompts" class="card">
+    <h2>Prompt kit</h2>
+    <p class="muted">Copy, paste, and adapt. Each prompt includes a built in guardrail. Use plain English and add your local policy notes where needed.</p>
+
+    <div class="copy-wrap">
+      <h3>Policy brief copilot</h3>
+      <button class="btn right" onclick="copyBlock('p1')">Copy</button>
+      <pre id="p1">Summarize the following document for a Deputy Director in seven bullets that a busy executive can scan. Then produce a 90 day action plan with owners, milestones, and risks. Keep the tone plain and neutral. 
+Before finalizing, list five ways this summary could be wrong, then verify each claim against the source text and correct any issues. 
+Output sections: Executive bullets, 90 day plan, Risk check with citations to the source.</pre>
+      <div class="copy-msg" id="p1msg">Copied</div>
+    </div>
+    <hr>
+
+    <div class="copy-wrap">
+      <h3>Grant prep sprint</h3>
+      <button class="btn right" onclick="copyBlock('p2')">Copy</button>
+      <pre id="p2">From the RFP excerpt below, create a compliance matrix with all mandatory items. Then draft a one page narrative that follows the matrix exactly and uses the applicant's language. 
+List missing data as a checklist of questions. 
+Output sections: Compliance matrix, Draft narrative, Missing data checklist.</pre>
+      <div class="copy-msg" id="p2msg">Copied</div>
+    </div>
+    <hr>
+
+    <div class="copy-wrap">
+      <h3>Client onboarding pack</h3>
+      <button class="btn right" onclick="copyBlock('p3')">Copy</button>
+      <pre id="p3">Based on the intake notes below, generate a welcome email, a statement of work outline, and a ten step kickoff timeline. 
+Ask five clarifying questions that would unblock delivery in week one. 
+Output sections: Welcome email, SOW outline, Ten step timeline, Clarifying questions.</pre>
+      <div class="copy-msg" id="p3msg">Copied</div>
+    </div>
+    <hr>
+
+    <div class="copy-wrap">
+      <h3>Constituent Q and A with citations</h3>
+      <button class="btn right" onclick="copyBlock('p4')">Copy</button>
+      <pre id="p4">Answer the resident question using the sources provided. 
+Include citations after each claim. Provide a confidence rating and offer a human handoff if confidence is low. 
+Output sections: Answer with citations, Confidence rating with reason, Offer of human handoff.</pre>
+      <div class="copy-msg" id="p4msg">Copied</div>
+    </div>
+  </section>
+
+  <!-- ROI Calculator -->
+  <section id="roi" class="card">
+    <h2>ROI calculator</h2>
+    <p class="muted">Estimate savings from a small pilot. Change any input and the math updates instantly. Values are saved in your browser.</p>
+    <div class="grid" style="grid-template-columns:repeat(12,1fr);gap:12px">
+      <div class="card" style="grid-column:span 6">
+        <h3>Simple model</h3>
+        <div class="grid" style="grid-template-columns:repeat(2,1fr);gap:12px">
+          <div>
+            <label>Team size</label>
+            <input id="teamSize" type="number" min="1" value="10">
+          </div>
+          <div>
+            <label>Hours per person per week on the target task</label>
+            <input id="hoursPerWeek" type="number" min="0" step="0.1" value="3">
+          </div>
+          <div>
+            <label>Fully loaded hourly rate in dollars</label>
+            <input id="hourlyRate" type="number" min="0" step="1" value="60">
+          </div>
+          <div>
+            <label>Percent of time saved</label>
+            <input id="pctSaved" type="number" min="0" max="100" step="1" value="30">
+          </div>
+        </div>
+        <hr>
+        <div class="kpis">
+          <div class="kpi"><b id="baselineCost">$1,800</b><span class="small">Weekly baseline cost</span></div>
+          <div class="kpi"><b id="weeklySavings">$540</b><span class="small">Weekly savings from AI</span></div>
+          <div class="kpi"><b id="annualSavings">$28,080</b><span class="small">Annualized savings</span></div>
+        </div>
+      </div>
+      <div class="card" style="grid-column:span 6">
+        <h3>Task list model</h3>
+        <table id="taskTable">
+          <thead>
+            <tr>
+              <th style="width:26%">Task name</th>
+              <th>Weekly volume</th>
+              <th>Minutes each</th>
+              <th>% saved</th>
+              <th>Minutes saved</th>
+              <th>Value per week</th>
+              <th></th>
+            </tr>
+          </thead>
+          <tbody></tbody>
+        </table>
+        <div class="flex" style="margin-top:10px">
+          <button class="btn" onclick="addTask()">Add task</button>
+          <button class="btn ghost" onclick="resetTasks()">Reset tasks</button>
+          <span class="small">Use your own tasks to get a better estimate.</span>
+        </div>
+        <hr>
+        <div class="kpis">
+          <div class="kpi"><b id="taskMinutesSaved">0</b><span class="small">Minutes saved per week</span></div>
+          <div class="kpi"><b id="taskValue">$0</b><span class="small">Estimated value per week</span></div>
+          <div class="kpi"><b id="taskAnnual">$0</b><span class="small">Annualized value</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- One Week Pilot Planner -->
+  <section id="pilot" class="card">
+    <h2>One week pilot planner</h2>
+    <p class="muted">Pick one frequent, low risk workflow. Capture a quick baseline, run five instances with one prompt, and bring a three slide readout next week.</p>
+    <div class="grid">
+      <div class="card" style="grid-column:span 7">
+        <h3>Define your pilot</h3>
+        <label>Sector</label>
+        <select id="sector">
+          <option>Government</option>
+          <option>Nonprofit</option>
+          <option>Small business</option>
+          <option>Education</option>
+          <option>Healthcare</option>
+          <option>Other</option>
+        </select>
+        <label style="margin-top:10px">Workflow name</label>
+        <input id="workflow" type="text" placeholder="Example: draft policy briefs for weekly leadership huddles">
+        <label style="margin-top:10px">Prompt recipe you will use</label>
+        <select id="recipe">
+          <option>Policy brief copilot</option>
+          <option>Grant prep sprint</option>
+          <option>Client onboarding pack</option>
+          <option>Constituent Q and A</option>
+        </select>
+        <label style="margin-top:10px">Risks you will watch</label>
+        <textarea id="risks" placeholder="Example: hallucinated citations, stale policy text, privacy concerns"></textarea>
+      </div>
+      <div class="card" style="grid-column:span 5">
+        <h3>Baseline and five runs</h3>
+        <table id="runsTable">
+          <thead>
+            <tr><th>Run</th><th>Minutes baseline</th><th>Minutes with AI</th><th>Notes</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>1</td><td><input type="number" min="0" step="1" class="b"></td><td><input type="number" min="0" step="1" class="a"></td><td><input type="text" class="n"></td></tr>
+            <tr><td>2</td><td><input type="number" min="0" step="1" class="b"></td><td><input type="number" min="0" step="1" class="a"></td><td><input type="text" class="n"></td></tr>
+            <tr><td>3</td><td><input type="number" min="0" step="1" class="b"></td><td><input type="number" min="0" step="1" class="a"></td><td><input type="text" class="n"></td></tr>
+            <tr><td>4</td><td><input type="number" min="0" step="1" class="b"></td><td><input type="number" min="0" step="1" class="a"></td><td><input type="text" class="n"></td></tr>
+            <tr><td>5</td><td><input type="number" min="0" step="1" class="b"></td><td><input type="number" min="0" step="1" class="a"></td><td><input type="text" class="n"></td></tr>
+          </tbody>
+        </table>
+        <div class="kpis">
+          <div class="kpi"><b id="avgReduction">0%</b><span class="small">Average time reduction</span></div>
+          <div class="kpi"><b id="minutesSaved">0</b><span class="small">Total minutes saved across runs</span></div>
+          <div class="kpi"><b id="pilotValue">$0</b><span class="small">Estimated weekly value of this workflow</span></div>
+        </div>
+      </div>
+    </div>
+    <div class="flex">
+      <button class="btn primary" onclick="exportPlan()">Download plan</button>
+      <button class="btn" onclick="window.print()">Print or save to PDF</button>
+      <button class="btn ghost" onclick="resetAll()">Reset all</button>
+      <span class="small">Your inputs save automatically in this browser.</span>
+    </div>
+  </section>
+
+  <!-- Resources -->
+  <section id="resources" class="card">
+    <h2>Resources and success criteria</h2>
+    <ul>
+      <li>Success criteria for week one: at least 20 percent time reduction, zero policy violations, one risk documented with mitigation.</li>
+      <li>Use the risk check prompt before you trust a result. Always verify against the source text.</li>
+      <li>Bring a three slide readout next week: before, after, next step.</li>
+    </ul>
+    <div class="badge">Evergreen</div>
+    <p class="small muted">This toolkit is designed for recurring cohorts. Update only the examples you show in class.</p>
+  </section>
+
+</main>
+
+<footer>
+  © <span id="year"></span> OptimaNova AI. All rights reserved.
+</footer>
+
+<script>
+// Utilities
+function money(x){return x.toLocaleString('en-US',{style:'currency',currency:'USD',maximumFractionDigits:0})}
+function pct(x){if(isNaN(x)) return '0%';return (Math.round(x))+'%';}
+function save(){ const data = collectAll(); localStorage.setItem('onova_week1', JSON.stringify(data)); }
+function load(){
+  const json = localStorage.getItem('onova_week1'); if(!json) return;
+  try{
+    const d = JSON.parse(json);
+    // simple
+    if(d.simple){teamSize.value=d.simple.teamSize;hoursPerWeek.value=d.simple.hoursPerWeek;hourlyRate.value=d.simple.hourlyRate;pctSaved.value=d.simple.pctSaved;}
+    // tasks
+    if(d.tasks && d.tasks.length){resetTasks(); d.tasks.forEach(t=>addTask(t.name,t.volume,t.minutes,t.saved));}
+    // pilot
+    if(d.pilot){
+      sector.value=d.pilot.sector||'Government';
+      workflow.value=d.pilot.workflow||'';
+      recipe.value=d.pilot.recipe||'Policy brief copilot';
+      risks.value=d.pilot.risks||'';
+      // runs
+      const rows = runsTable.querySelectorAll('tbody tr');
+      (d.pilot.runs||[]).forEach((r,i)=>{
+        if(rows[i]){
+          rows[i].querySelector('.b').value=r.b||'';
+          rows[i].querySelector('.a').value=r.a||'';
+          rows[i].querySelector('.n').value=r.n||'';
+        }
+      });
+    }
+  }catch(e){console.warn(e)}
+  recalc();
+}
+function collectAll(){
+  // simple model
+  const simple = {
+    teamSize: Number(teamSize.value||0),
+    hoursPerWeek: Number(hoursPerWeek.value||0),
+    hourlyRate: Number(hourlyRate.value||0),
+    pctSaved: Number(pctSaved.value||0)
+  };
+  // tasks
+  const tasks = [];
+  document.querySelectorAll('#taskTable tbody tr').forEach(tr=>{
+    tasks.push({
+      name: tr.querySelector('.t').value||'',
+      volume: Number(tr.querySelector('.v').value||0),
+      minutes: Number(tr.querySelector('.m').value||0),
+      saved: Number(tr.querySelector('.s').value||0)
+    });
+  });
+  // pilot
+  const runs = [];
+  runsTable.querySelectorAll('tbody tr').forEach(tr=>{
+    runs.push({b:Number(tr.querySelector('.b').value||0),a:Number(tr.querySelector('.a').value||0),n:tr.querySelector('.n').value||''});
+  });
+  const pilot = {
+    sector: sector.value,
+    workflow: workflow.value,
+    recipe: recipe.value,
+    risks: risks.value,
+    runs: runs
+  };
+  return { simple, tasks, pilot };
+}
+function exportPlan(){
+  const data = collectAll();
+  const text = [
+    'OptimaNova AI • Week 1 Pilot Plan',
+    'Sector: '+data.pilot.sector,
+    'Workflow: '+data.pilot.workflow,
+    'Recipe: '+data.pilot.recipe,
+    'Risks: '+data.pilot.risks,
+    '',
+    'Runs (baseline vs with AI):',
+    ...data.pilot.runs.map((r,i)=>`Run ${i+1}: ${r.b} min -> ${r.a} min | ${r.n}`),
+    '',
+    'Simple model:',
+    `Team size: ${data.simple.teamSize}`,
+    `Hours per person per week: ${data.simple.hoursPerWeek}`,
+    `Hourly rate: ${money(data.simple.hourlyRate)}`,
+    `Percent saved: ${data.simple.pctSaved}%`
+  ].join('\n');
+  const blob = new Blob([text],{type:'text/plain'});
+  const url = URL.createObjectURL(blob);
+  const a = document.createElement('a');
+  a.href = url;
+  a.download = 'OptimaNova_Week1_Pilot_Plan.txt';
+  a.click();
+  URL.revokeObjectURL(url);
+}
+
+// Copy blocks
+function copyBlock(id){
+  const el = document.getElementById(id);
+  const text = el.innerText;
+  navigator.clipboard.writeText(text).then(()=>{
+    const msg = document.getElementById(id+'msg');
+    if(msg){msg.classList.add('show');setTimeout(()=>msg.classList.remove('show'),900);}
+  });
+}
+
+// Simple ROI model
+function recalc(){
+  const ts = Number(teamSize.value||0);
+  const hpw = Number(hoursPerWeek.value||0);
+  const rate = Number(hourlyRate.value||0);
+  const ps = Number(pctSaved.value||0)/100.0;
+
+  const baseline = ts*hpw*rate;
+  const weekly = baseline*ps;
+  const annual = weekly*52;
+
+  baselineCost.textContent = money(baseline);
+  weeklySavings.textContent = money(weekly);
+  annualSavings.textContent = money(annual);
+
+  // Task model
+  let totalMinutes = 0;
+  document.querySelectorAll('#taskTable tbody tr').forEach(tr=>{
+    const vol = Number(tr.querySelector('.v').value||0);
+    const mins = Number(tr.querySelector('.m').value||0);
+    const saved = Number(tr.querySelector('.s').value||0)/100.0;
+    const mSaved = vol*mins*saved;
+    tr.querySelector('.ms').textContent = Math.round(mSaved);
+    const v = mSaved/60*rate;
+    tr.querySelector('.val').textContent = money(v);
+    totalMinutes += mSaved;
+  });
+  taskMinutesSaved.textContent = Math.round(totalMinutes);
+  const tValue = totalMinutes/60*Number(hourlyRate.value||0);
+  taskValue.textContent = money(tValue);
+  taskAnnual.textContent = money(tValue*52);
+
+  // Pilot runs
+  let totalB = 0, totalA = 0;
+  runsTable.querySelectorAll('tbody tr').forEach(tr=>{
+    totalB += Number(tr.querySelector('.b').value||0);
+    totalA += Number(tr.querySelector('.a').value||0);
+  });
+  const savedMin = Math.max(totalB - totalA, 0);
+  minutesSaved.textContent = Math.round(savedMin);
+  const avg = totalB>0 ? (savedMin/totalB*100) : 0;
+  avgReduction.textContent = pct(avg);
+  // Estimate value per week for this workflow using team hourly rate
+  pilotValue.textContent = money((savedMin/60)*rate);
+  save();
+}
+
+// Task table operations
+function addTask(name='',volume=10,minutes=10,saved=30){
+  const tr = document.createElement('tr');
+  tr.innerHTML = `
+    <td><input class="t" type="text" value="${name}"></td>
+    <td><input class="v" type="number" min="0" step="1" value="${volume}"></td>
+    <td><input class="m" type="number" min="0" step="1" value="${minutes}"></td>
+    <td><input class="s" type="number" min="0" max="100" step="1" value="${saved}"></td>
+    <td class="ms">0</td>
+    <td class="val">$0</td>
+    <td><button class="btn" onclick="this.closest('tr').remove(); recalc(); save();">Remove</button></td>`;
+  document.querySelector('#taskTable tbody').appendChild(tr);
+  tr.querySelectorAll('input').forEach(i=>i.addEventListener('input', recalc));
+  recalc();
+  save();
+}
+function resetTasks(){
+  document.querySelector('#taskTable tbody').innerHTML='';
+  addTask('Draft internal brief', 5, 30, 35);
+  addTask('Grant narrative edits', 3, 45, 30);
+  addTask('Client welcome pack', 2, 40, 40);
+}
+function resetAll(){
+  localStorage.removeItem('onova_week1');
+  // reset simple
+  teamSize.value=10; hoursPerWeek.value=3; hourlyRate.value=60; pctSaved.value=30;
+  // reset tasks
+  resetTasks();
+  // reset pilot
+  sector.value='Government';
+  workflow.value='';
+  recipe.value='Policy brief copilot';
+  risks.value='';
+  runsTable.querySelectorAll('tbody tr').forEach(tr=>{
+    tr.querySelector('.b').value='';
+    tr.querySelector('.a').value='';
+    tr.querySelector('.n').value='';
+  });
+  recalc();
+}
+
+// Listeners
+[teamSize,hoursPerWeek,hourlyRate,pctSaved].forEach(el=>el.addEventListener('input', recalc));
+document.querySelectorAll('#runsTable input').forEach(el=>el.addEventListener('input', recalc));
+
+// Init
+document.getElementById('year').textContent = new Date().getFullYear();
+resetTasks();
+load();
+recalc();
+</script>
+</body>
+</html>
